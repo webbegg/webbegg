@@ -1,7 +1,8 @@
 ## Hi, I'm Marcos
 
-I build product software end to end: visual builders for Nuxt, native desktop apps in Rust, and the
-tooling that lets AI agents ship real code, with tests, reviews and evidence before every PR.
+I build product software end to end, frontend to backend: web platforms and visual builders, APIs,
+native desktop apps, and the tooling that lets AI agents ship real code, with tests, reviews and
+evidence before every PR.
 
 20+ years across product, design and engineering, nearly ten of them as a co-founder. By day I'm
 Lead Frontend Engineer at [Lighthouse](https://www.mylighthouse.com). Everything below is my own
